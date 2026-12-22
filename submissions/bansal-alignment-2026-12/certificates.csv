@@ -1,0 +1,2 @@
+t,v,k,N,file,mode,source_detail,construction,builds_on,credit,notes
+6,8,15,524224,CPHF_2_15_8_6_d2.txt,auto affine pairs 2,HOW.md section 2 with ca-tools at a57cc9492dfbb2cac80ea9dd699a2d3e98f3923e,"Jack Yuan's two-dimensional row-space alignment on Bai XunDi's Singer CPHF for CA(524280; 6, 15, 8) followed by affine subspace restriction",cphf-smc2006;deposit-bai2026;singer-cphf-bai2026;cphf-cl2018;ipo-wcs2022,Arihant Bansal,Two shared generator rows over GF(8)
