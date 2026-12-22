@@ -1,0 +1,8 @@
+t,v,k,N,file,source_detail,construction,builds_on,credit,notes
+4,20,26,390495,CA_390495_4_26_20.txt,python3 programs/matching.py --emit 4 26 20,Bush orthogonal array with symbol erasure and bipartite matching of missing interactions to erased cells,oa-bush1952;fuse-ckrs2010,Arihant Bansal,GF(25)
+4,21,26,390521,CA_390521_4_26_21.txt,python3 programs/matching.py --emit 4 26 21,Bush orthogonal array with symbol erasure and bipartite matching of missing interactions to erased cells,oa-bush1952;fuse-ckrs2010,Arihant Bansal,GF(25)
+4,22,26,390547,CA_390547_4_26_22.txt,python3 programs/matching.py --emit 4 26 22,Bush orthogonal array with symbol erasure and bipartite matching of missing interactions to erased cells,oa-bush1952;fuse-ckrs2010,Arihant Bansal,GF(25)
+4,23,26,390573,CA_390573_4_26_23.txt,python3 programs/matching.py --emit 4 26 23,Bush orthogonal array with symbol erasure and bipartite matching of missing interactions to erased cells,oa-bush1952;fuse-ckrs2010,Arihant Bansal,GF(25)
+4,23,28,531329,CA_531329_4_28_23.txt,python3 programs/matching.py --emit 4 28 23,Bush orthogonal array with symbol erasure and bipartite matching of missing interactions to erased cells,oa-bush1952;fuse-ckrs2010,Arihant Bansal,GF(27)
+4,24,26,390599,CA_390599_4_26_24.txt,python3 programs/matching.py --emit 4 26 24,Bush orthogonal array with symbol erasure and bipartite matching of missing interactions to erased cells,oa-bush1952;fuse-ckrs2010,Arihant Bansal,GF(25)
+4,24,28,531357,CA_531357_4_28_24.txt,python3 programs/matching.py --emit 4 28 24,Bush orthogonal array with symbol erasure and bipartite matching of missing interactions to erased cells,oa-bush1952;fuse-ckrs2010,Arihant Bansal,GF(27)
